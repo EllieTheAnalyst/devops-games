@@ -11,11 +11,11 @@ Before implementing games as a team, I build each game solo to understand the lo
 - **Dog** — coming soon
 
 ## Team Workflow
-This repo is used to practice collaborative development with a team of 5:
+This repo is used to practice code game structure before collaborative development with a team of 5, where I practice:
 - Task management in **Jira**
 - Feature **branches** per task
 - **Pull requests** for code review
 - **Merging** into main after approval
 
 ## Module
-HSLU — DevOps, 2026
+HSLU — DevOps for Software Engineering, 2026
