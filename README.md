@@ -18,4 +18,4 @@ This repo is used to practice code game structure before collaborative developme
 - **Merging** into main after approval
 
 ## Module
-HSLU — DevOps for Software Engineering, 2026
+HSLU — DevOps: Git, Docker & Software Engineering in Python, 2026
